@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guestbook</title>
+  </head>
+  <body>
+    <h1>Guestbook</h1>
+
+    <form method="post" action="/messages">
+      <input type="text" name="message" placeholder="Leave a message…" />
+      <button>Sign</button>
+    </form>
+
+    <ul>
+      <!--
+        ⚠️  Tasks 4 & 5:  <%%- %>  outputs RAW HTML — it does NOT escape.
+        The message line below is deliberately UNSAFE so you can trigger an XSS
+        attack, then FIX it by changing  <%%- msg %>  to  <%%= msg %>.
+      -->
+      <% for (const msg of messages) { %>
+        <li><%- msg %></li>
+      <% } %>
+    </ul>
+  </body>
+</html>
