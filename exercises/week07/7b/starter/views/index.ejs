@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guestbook</title>
+  </head>
+  <body>
+    <h1>Guestbook</h1>
+
+    <% if (name) { %>
+      <p>Signed in as <strong><%= name %></strong> · visit #<%= visits %></p>
+    <% } else { %>
+      <p>Not signed in · visit #<%= visits %></p>
+      <!-- TODO (Task 1): a form POSTing to /name with a text input name="name" and a button -->
+    <% } %>
+
+    <form method="post" action="/messages">
+      <!-- TODO (Task 4): add a hidden CSRF field:
+           <input type="hidden" name="_csrf" value="<%= csrfToken %>" /> -->
+      <input type="text" name="message" placeholder="Leave a message…" />
+      <button>Sign</button>
+    </form>
+
+    <ul>
+      <% for (const msg of messages) { %>
+        <li>
+          <%= msg.text %>
+          <!-- TODO (Task 2): a small delete form:
+               POST to /messages/<%= msg.id %>/delete, with the CSRF hidden field -->
+        </li>
+      <% } %>
+    </ul>
+  </body>
+</html>
