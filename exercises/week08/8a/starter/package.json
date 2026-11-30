@@ -1,0 +1,10 @@
+{
+  "name": "wd-week08-8a",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Block 8a — async JavaScript (callbacks, promises, async/await). Run with Node.",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
