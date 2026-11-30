@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "How the web works", "body": "Client, server, and the request/response cycle." },
+  { "id": 2, "title": "Writing HTML", "body": "Structure and meaning, one tag at a time." },
+  { "id": 3, "title": "Styling with CSS", "body": "Colour, layout, and a small design system." },
+  { "id": 4, "title": "JavaScript in the browser", "body": "The DOM, events, and now fetch." }
+]
