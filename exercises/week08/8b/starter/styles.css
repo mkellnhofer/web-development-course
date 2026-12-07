@@ -1,0 +1,19 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #14161b;
+}
+
+#status { color: #6b7280; }
+#status.error { color: #c2482a; font-weight: 600; }
+
+.post {
+  border: 1px solid #e4e6ef;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.post h2 { margin: 0 0 0.5rem; font-size: 1.2rem; }
+.post p { margin: 0; }
