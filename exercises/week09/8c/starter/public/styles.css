@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 32rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #14161b;
+}
+
+h1 small { color: #6b7280; font-size: 0.6em; font-weight: normal; }
+
+#form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+#input { flex: 1; padding: 0.5rem; font-size: 1rem; }
+#form button { padding: 0.5rem 1rem; font-size: 1rem; cursor: pointer; }
+
+#status.error { color: #c2482a; font-weight: 600; }
+
+#messages { list-style: none; padding: 0; }
+#messages li {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e4e6ef;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
