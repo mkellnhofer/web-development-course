@@ -1,0 +1,13 @@
+{
+  "name": "wd-week09-8d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Block 8d — routed vanilla-JS single-page app (guestbook + About view).",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

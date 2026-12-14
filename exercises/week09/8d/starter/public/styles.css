@@ -1,0 +1,32 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 1rem;
+  color: #14161b;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e4e6ef;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+nav a { color: #3a34d6; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+#input { flex: 1; padding: 0.5rem; font-size: 1rem; }
+form button { padding: 0.5rem 1rem; cursor: pointer; }
+
+#status.error { color: #c2482a; font-weight: 600; }
+
+#messages { list-style: none; padding: 0; }
+#messages li {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #e4e6ef;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
