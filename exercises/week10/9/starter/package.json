@@ -1,0 +1,13 @@
+{
+  "name": "wd-week10-9",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Block 9 — the guestbook rebuilt in Vue 3 (CDN, no build step).",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
